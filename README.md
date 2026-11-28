@@ -1,24 +1,38 @@
-# MekaGruppo — Website Concept
+# MekaGruppo — Multi-page website concept
 
-A premium, responsive digital-headquarters concept for MekaGruppo.
+A responsive, multi-page editorial website concept for MekaGruppo.
 
-## Preview locally
-Open `index.html` in a browser. The site is a static HTML/CSS/JavaScript experience and requires no build step.
+## Pages
+- Home
+- About
+- What We Do (capabilities)
+- Events & Experiences
+- Digital & Communications
+- Partnerships & Sponsorship
+- Our Ecosystem
+- Africa Digital Prosperity Summit (ADPS)
+- AfroVoyages
+- Festival of Ghana Show
+- digITfridays
+- Our Work (portfolio framework)
+- Insights (editorial framework)
+- Contact
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then Save.
-4. Wait for the Pages deployment to finish. The public site URL will be:
-   https://kaylee7-ai.github.io/MekaGruppo-Website/
+## Technology
+Static HTML, shared CSS and vanilla JavaScript. No framework or build step is required.
 
-## Included
-- Responsive editorial-style homepage
-- Company positioning and capabilities
-- Ecosystem feature cards
-- Four-step approach section
-- Project brief form that opens a pre-filled WhatsApp message
-- Mobile navigation, reveal animations, reduced-motion support and SEO metadata
+## Publish
+GitHub Pages is configured to publish from `main` at the repository root:
+https://kaylee7-ai.github.io/MekaGruppo-Website/
 
-## Before presenting as official
-This is an independent concept preview, not an official MekaGruppo publication. Confirm the company's preferred logo, brand system, official contact details, initiative status, event dates, approved photography and portfolio before launch. Publicly referenced initiative descriptions are deliberately broad. The WhatsApp contact number and email should be reconfirmed with the company before production use. Stock imagery is illustrative and is not represented as MekaGruppo's own event photography.
+## Important approval checklist
+This is an independent concept preview, not an official MekaGruppo publication. Before production launch:
+- Confirm official logo, brand colours, company description and leadership details.
+- Confirm the current status, programme formats and official ownership of each initiative.
+- Replace stock photos with MekaGruppo-approved project and event imagery.
+- Add only verified portfolio case studies, clients, testimonials and outcomes.
+- Confirm the official phone, WhatsApp and email details.
+- Confirm event dates, venues, speakers, registration and sponsorship packages before publishing.
+- Connect the contact form to an approved inbox/CRM. The current form prepares a WhatsApp message and does not store leads.
+
+Stock images are illustrative and do not depict verified MekaGruppo projects.
