@@ -1,6 +1,8 @@
-
 const menu=document.querySelector('.menu'),links=document.querySelector('.navlinks');
 if(menu&&links){menu.addEventListener('click',()=>{let o=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(o));menu.textContent=o?'×':'☰'});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}))}
 document.querySelectorAll('.reveal').forEach(el=>{if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});io.observe(el)}else el.classList.add('visible')});
 document.querySelectorAll('[data-brief-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const text=['Hello MekaGruppo, I would like to make an enquiry.','Name: '+d.get('name'),'Email: '+d.get('email'),'Organisation: '+(d.get('organisation')||'Not provided'),'Area: '+d.get('interest'),'Message: '+d.get('message')].join('\n');window.open('https://wa.me/233244673941?text='+encodeURIComponent(text),'_blank','noopener')}));
 document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
+const art=document.querySelector('[data-parallax]');
+if(art&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&matchMedia('(pointer:fine)').matches){const hero=art.closest('.home-hero');hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.transform='rotateY('+x*5+'deg) rotateX('+(-y*4)+'deg)'});hero.addEventListener('pointerleave',()=>art.style.transform='rotateY(0) rotateX(0)')}
+document.querySelectorAll('.navlinks a').forEach(a=>{if(a.getAttribute('href')===location.pathname.split('/').pop())a.classList.add('active')});
