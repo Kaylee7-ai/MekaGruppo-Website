@@ -75,3 +75,15 @@ img[data-depth],.stage-image,.initiative-image{transform:translateZ(0);transitio
 .mobile-drawer-open{overflow:hidden}.form-success{padding:18px;border:1px solid #c8a25266;background:#c8a25212;color:#f5f2eb}.form-success[hidden]{display:none}
 @media(max-width:980px){.initiative-track>*{flex-basis:calc(50% - 8px)}}
 @media(max-width:720px){.initiative-track>*{flex-basis:82%}.stage-frame{min-height:300px}}
+
+
+/* Final MekaGruppo editorial palette tokens */
+:root{--ink:#F5F2EB;--ink2:#171615;--paper:#0E0E10;--white:#171615;--muted:#AAA49A;--line:rgba(255,255,255,.12);--coral:#C8A252;--teal:#C8A252;--gold:#C8A252;--blue:#C8A252}
+body{background:#0E0E10;color:#F5F2EB}
+.home-hero{background:#0E0E10;color:#F5F2EB}
+.home-hero h1,.home-capabilities h2,.home-ecosystem h2,.home-insights h2,.home-contact h2{color:#F5F2EB}
+.stage-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.48;mix-blend-mode:screen;z-index:0}
+.hero-art>*:not(.stage-image){position:relative;z-index:1}
+.initiative-visual{isolation:isolate}
+.initiative-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.48;z-index:-1}
+@media(max-width:720px){.navlinks{background:#11100e}}
